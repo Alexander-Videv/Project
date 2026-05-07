@@ -1,0 +1,12 @@
+/home/sashos/MyFiles/School/3.2/MPR/Project/build/CMakeFiles/lb_core.dir
+/home/sashos/MyFiles/School/3.2/MPR/Project/build/CMakeFiles/backend_app.dir
+/home/sashos/MyFiles/School/3.2/MPR/Project/build/CMakeFiles/lb_app.dir
+/home/sashos/MyFiles/School/3.2/MPR/Project/build/CMakeFiles/client_app.dir
+/home/sashos/MyFiles/School/3.2/MPR/Project/build/CMakeFiles/timed_client_app.dir
+/home/sashos/MyFiles/School/3.2/MPR/Project/build/CMakeFiles/test_backend.dir
+/home/sashos/MyFiles/School/3.2/MPR/Project/build/CMakeFiles/test_thread_pool.dir
+/home/sashos/MyFiles/School/3.2/MPR/Project/build/CMakeFiles/test_reactor.dir
+/home/sashos/MyFiles/School/3.2/MPR/Project/build/CMakeFiles/test_load_balancer.dir
+/home/sashos/MyFiles/School/3.2/MPR/Project/build/CMakeFiles/test.dir
+/home/sashos/MyFiles/School/3.2/MPR/Project/build/CMakeFiles/edit_cache.dir
+/home/sashos/MyFiles/School/3.2/MPR/Project/build/CMakeFiles/rebuild_cache.dir

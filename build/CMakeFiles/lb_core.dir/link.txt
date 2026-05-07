@@ -1,0 +1,2 @@
+/usr/bin/ar qc liblb_core.a CMakeFiles/lb_core.dir/src/payload.cpp.o CMakeFiles/lb_core.dir/src/backend_server.cpp.o CMakeFiles/lb_core.dir/src/thread_pool.cpp.o CMakeFiles/lb_core.dir/src/reactor.cpp.o CMakeFiles/lb_core.dir/src/load_balancer.cpp.o CMakeFiles/lb_core.dir/src/client.cpp.o
+/usr/bin/ranlib liblb_core.a

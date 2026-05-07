@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/lb_app.dir/link.d CMakeFiles/lb_app.dir/lb/main_lb.cpp.o -o lb_app  liblb_core.a -lpthread

@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/client_app.dir/link.d CMakeFiles/client_app.dir/client/main_client.cpp.o -o client_app  liblb_core.a -lpthread

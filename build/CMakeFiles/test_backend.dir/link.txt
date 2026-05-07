@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/test_backend.dir/link.d CMakeFiles/test_backend.dir/tests/test_backend.cpp.o -o test_backend  liblb_core.a -lpthread
